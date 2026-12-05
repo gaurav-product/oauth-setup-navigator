@@ -12,7 +12,9 @@ A developer building an AI agent wants their users to connect an app. Before lau
 
 ## Try it
 
-Open `index.html` (or the hosted link in the submission notes).
+**Live:** https://gaurav-product.github.io/oauth-setup-navigator/ · **Code:** https://github.com/gaurav-product/oauth-setup-navigator
+
+Or open `index.html` locally.
 
 1. **Library.** Six varied, researched guides: GitHub (1/5), Notion (2), Slack (2), Zoom (3), LinkedIn (easy for sign-in, hard for marketing APIs), and Gmail (5/5, restricted scopes plus a CASA security assessment).
 2. **Investigate any app.** Enter a name or website and paste an API key. A free Google Gemini key from aistudio.google.com/apikey works, as does an Anthropic key. The agent researches the app live and opens a shareable guide in about 30–90 seconds.
