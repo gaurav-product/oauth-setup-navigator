@@ -1,0 +1,102 @@
+# 100 apps that support OAuth for third-party developers — batch input for agent.py
+# In the library (6): GitHub, Notion, Slack, Zoom, LinkedIn, Google (Gmail API)
+GitHub
+Notion
+Slack
+Zoom
+LinkedIn
+Google Gmail API
+Google Calendar API
+Google Drive API
+Google Sheets API
+YouTube Data API
+Microsoft Graph (Outlook, Teams, OneDrive)
+Microsoft Dynamics 365
+Salesforce
+HubSpot
+Pipedrive
+Zoho CRM
+Freshdesk
+Freshsales
+Zendesk
+Intercom
+Help Scout
+Front
+Gorgias
+Atlassian Jira
+Atlassian Confluence
+Bitbucket
+GitLab
+Linear
+Asana
+Trello
+monday.com
+ClickUp
+Basecamp
+Wrike
+Smartsheet
+Airtable
+Coda
+Miro
+Figma
+Canva
+Dropbox
+Box
+Evernote
+Todoist
+Calendly
+Typeform
+SurveyMonkey
+Jotform
+DocuSign
+Dropbox Sign
+PandaDoc
+Shopify
+BigCommerce
+WooCommerce
+Square
+Stripe Connect
+PayPal
+QuickBooks Online
+Xero
+FreshBooks
+Sage Accounting
+Gusto
+Deel
+BambooHR
+Workday
+Greenhouse
+Lever
+Mailchimp
+Constant Contact
+Klaviyo
+SendGrid
+Brevo
+ActiveCampaign
+Marketo
+Meta (Facebook & Instagram Graph API)
+X (Twitter)
+Reddit
+Pinterest
+TikTok for Developers
+Snapchat Marketing API
+Google Ads
+Microsoft Advertising
+Spotify
+Twitch
+Discord
+Webex
+RingCentral
+Dialpad
+Aircall
+Twilio
+Vimeo
+Wistia
+Strava
+Fitbit
+Withings
+Oura
+Amazon (Login with Amazon / SP-API)
+eBay
+Etsy
+Okta
